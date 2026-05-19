@@ -1,0 +1,23 @@
+# Buat virtual environment baru beserta dependensinya
+python -m venv .env
+
+# Command untuk Mengaktifkan Virtual Environment
+ .env\Scripts\Activate.ps1
+
+# Install dependency
+pip install -r requirements.txt
+
+# Menjalankan skrip
+python main.py
+
+# Menjalankan unit test pada folder tests
+python -m unittest discover tests
+
+# Menjalankan test coverage pada folder tests
+coverage run -m unittest discover tests
+
+# melihat hasil report  
+coverage report -m
+
+# URL Google Sheets : 
+https://docs.google.com/spreadsheets/d/1RX2GPZKB-RRVVBwXhFqONI13FGCnO6qbF_xqtrbIYq0/edit?usp=sharing
